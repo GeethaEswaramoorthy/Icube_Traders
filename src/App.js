@@ -8,7 +8,6 @@ import Vision from './components/Vision/Vision';
 import AboutUs from './components/About us/Aboutus';
 import Contact from './components/Contact/Contact';
 import Products from './components/Products/Products';
-import BackButton from './components/Backbutton/Backbutton';
 
 function App() {
   return (
@@ -16,7 +15,6 @@ function App() {
 
       <BrowserRouter>
         <Header /> {/* Common Header */}
-        {/* <BackButton />    */}
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/mission" element={<Mission />} />
@@ -26,7 +24,6 @@ function App() {
           <Route path="/products" element={<Products />} />
 
         </Routes>
-
 
         <Footer /> {/* Common Footer */}
       </BrowserRouter>
