@@ -1,0 +1,98 @@
+/* ===== PAGE ===== */
+.aboutus-page {
+  padding-top: 3px;
+}
+
+/* ===== HERO ===== */
+.aboutus-hero {
+  /* background: linear-gradient(to right, #1e3c72, #2a5298); */
+background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.aboutus-hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.aboutus-hero p {
+  font-size: 18px;
+}
+
+/* ===== CONTENT ===== */
+.aboutus-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 10%;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.aboutus-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.aboutus-image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.aboutus-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.aboutus-content h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+.aboutus-content p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.aboutus-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.aboutus-content li {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+/* ===== STATS ===== */
+.aboutus-stats {
+  /* background: #f4f6f8; */
+  padding: 60px 10%;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.stat {
+  /* background: white; */
+  background-color:darksalmon;
+  padding: 30px;
+  width: 200px;
+  border-radius: 100px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  justify-content: space-around;
+  justify-content: space-between;
+}
+
+.stat h3 {
+  font-size: 32px;
+  /* color: #1e3c72; */
+  margin-bottom: 10px;
+}

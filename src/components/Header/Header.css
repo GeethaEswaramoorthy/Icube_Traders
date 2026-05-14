@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 20px;
+  background-color: lightcyan;
+  position: relative;
+}
+
+.logo-name {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.nav-links {
+  display: flex;
+}
+
+.Menu {
+  margin: 0 12px;
+  color: black;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* 🔥 Hamburger Hidden in Desktop */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: lightcyan;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .Menu {
+    margin: 10px 0;
+    font-size: 18px;
+  }
+}

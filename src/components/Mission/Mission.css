@@ -1,0 +1,66 @@
+/* ===== PAGE WRAPPER ===== */
+.mission-page {
+  padding-top: 3px;
+  /* background-color: lightblue;
+   */
+}
+
+/* ===== HERO ===== */
+.mission-hero {
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.mission-hero h1 {
+  font-size: 42px;
+}
+
+/* ===== CONTENT ===== */
+.mission-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 10%;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.mission-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.mission-image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.mission-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.mission-content h2 {
+  font-size: 32px;
+  color: #1e3c72;
+  margin-bottom: 20px;
+}
+
+.mission-content p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.mission-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.mission-content li {
+  margin-bottom: 10px;
+  font-weight: 500;
+}

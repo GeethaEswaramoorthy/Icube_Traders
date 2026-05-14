@@ -1,0 +1,65 @@
+/* ===== PAGE WRAPPER ===== */
+.vision-page {
+  padding-top: 3px;
+}
+
+/* ===== HERO ===== */
+.vision-hero {
+  /* background: linear-gradient(to right, #0f2027, #203a43, #2c5364); */
+background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.vision-hero h1 {
+  font-size: 42px;
+} 
+
+/* ===== CONTENT ===== */
+.vision-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 10%;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.vision-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.vision-content h2 {
+  font-size: 32px;
+  color: #1e3c72;
+  margin-bottom: 20px;
+}
+
+.vision-content p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.vision-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.vision-content li {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.vision-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.vision-image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
